@@ -1,5 +1,3 @@
-# General troubleshooting
-
 ## sctoapi
 
 1. Always make sure you are running the latest version of the command. To confirm, run `ado update` in Stata.
