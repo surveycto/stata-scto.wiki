@@ -9,7 +9,7 @@
      1. From previous experience, passwords with special characters may cause issues with the command. If needed, remove any special characters from your password and try again.
    * **date()** - If you’re passing 0 in this parameter, ensure that you’re taking into account our [API rate limits](https://support.surveycto.com/hc/en-us/articles/360033156894-REST-API-documentation). Otherwise, if you’re passing a specific date, ensure that:
      1. It is a valid date value. You can type `help sctoapi` to learn more about all valid formats, but a [unix timestamp](https://www.unixtimestamp.com/) is probably the most common one.
-     1. You have completed submissions from after that date (exclusive).
+     1. You have completed submissions from after that date (inclusive).
    * **output()** - Ensure that your folder path exists and it’s valid. If you’re having trouble, try to run the same command with a different, shorter output folder (e.g. "C:\Users\user\Desktop") to see if the outcome changes.
 1. Confirm that your [Stata limits](https://www.stata.com/products/which-stata-is-right-for-me/) are enough to accommodate the dataset you are trying to download. If possible, export your data via the _Export_ tab / [SurveyCTO Desktop](https://docs.surveycto.com/05-exporting-and-publishing-data/02-exporting-data-with-surveycto-desktop/01.using-desktop.html), to understand the structure and size of your data.
 1. The sctoapi command first generates and saves a JSON file in your output folder. From there, it saves the dataset in CSV format. Always search for JSON files in your output folder for clues. If there was any API request error, it will probably be saved inside the JSON file.
