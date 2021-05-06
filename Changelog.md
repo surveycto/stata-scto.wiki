@@ -1,4 +1,3 @@
-# Changelog
 All notable changes to the scto Stata package will be documented in this file.
 
 ## 2021-03-23
