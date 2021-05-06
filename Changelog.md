@@ -38,4 +38,4 @@ Release of the **sctomedia** command
 ## 2019-01-30
 ### Added
 Release of the **sctostreamcsv** command
-Release of the **sctostreamsum** command****
+Release of the **sctostreamsum** command
